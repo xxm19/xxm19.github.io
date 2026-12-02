@@ -39,7 +39,7 @@
                 <div id="profile-name">Xiaomeng Xu 徐霄萌</div>
                 <div id="profile-email">xuxm at stanford dot edu</div>
                 <p>
-                    I am a final year PhD candidate in Electrical Engineering at Stanford University, advised by Prof. <a href="https://shurans.github.io/">Shuran Song</a> and part of the <a href="http://real.stanford.edu/">REALab</a>. I'm grateful to be supported by the <a href="https://woods.stanford.edu/educating-leaders/education-leadership-programs/stanford-interdisciplinary-graduate-fellowships">Stanford Interdisciplinary Graduate Fellowship</a>. Previously, I obtained a B.E. in Automation Engineering from Tsinghua University, where I worked with Prof. <a href="https://ericyi.github.io/">Li Yi</a> and Prof. <a href="http://geometry.stanford.edu/member/guibas/index.html">Leonidas J. Guibas</a> (at Stanford).
+                    I am a final-year PhD candidate in Electrical Engineering at Stanford University, advised by Prof. <a href="https://shurans.github.io/">Shuran Song</a> and part of the <a href="http://real.stanford.edu/">REALab</a>. I'm grateful to be supported by the <a href="https://woods.stanford.edu/educating-leaders/education-leadership-programs/stanford-interdisciplinary-graduate-fellowships">Stanford Interdisciplinary Graduate Fellowship</a>. Previously, I obtained a B.E. in Automation Engineering from Tsinghua University, where I worked with Prof. <a href="https://ericyi.github.io/">Li Yi</a> and Prof. <a href="http://geometry.stanford.edu/member/guibas/index.html">Leonidas J. Guibas</a> (at Stanford).
                     <br>
                     <br>
                     My research focuses on leveraging machine learning algorithms to design and control robots, enabling them to perform complex manipulation tasks efficiently and robustly in the real world. Specifically, I'm interested in whole-body manipulation and hardware software co-design.
@@ -75,6 +75,7 @@
         <div class="section" id="updates">
             <h1>News</h1>
             <ul id="news-list">
+                <li> <b>Nov 2026</b> <a href="https://compliant-residual-dagger.github.io/">Compliant Residual DAgger</a> received an <b>IJRR Best Paper Honorable Mention</b>! 🎉</li>
                 <li> <b>Sep 2026</b> <a href="https://hommi-robot.github.io/">HoMMI</a> won Best Paper at the <a href="https://bimanual-robot-learning.github.io">Bimanual Robot Learning Workshop @ IROS 2026</a>! 🎉</li>
                 <li> <b>Sep 2026</b> <a href="https://compliant-residual-dagger.github.io/">Compliant Residual DAgger</a>'s extended version is accepted to IJRR! 🎉</li>
                 <li> <b>Jul 2026</b> <a href="https://panovine-bot.github.io/">PanoVine</a> and <a href="https://mofpo.github.io/">Mixture of Frames Policy</a> are accepted to CoRL 2026, see you in Austin! 🎉</li>
@@ -138,36 +139,6 @@
                 </div>
             </div>
 
-            <div class="pub" data-topics="manipulation" data-selected="false">
-                <a href="https://mofpo.github.io" style="height: 12em;" class="research-thumb">
-                    <video id="teaser-mof" autoplay muted loop playsinline preload="auto" width="100%">
-                        <source src="figs/mof_teaser.mp4" type="video/mp4">
-                    </video>
-                </a>
-                <div class="pub-info">
-                <a href="https://mofpo.github.io" class="research-proj-title">
-                    Mixture of Frames Policy: Multi-Frame Action Denoising for Bimanual Mobile Manipulation
-                </a>
-                <p>
-                    <a style="color:#000;" href="https://www.dianwang.io/">Dian Wang*</a>,
-                    <a style="color:#000;" href="https://jisangpark.com">Jisang Park*</a>,
-                    <b>Xiaomeng Xu</b>,
-                    <a style="color:#000;" href="https://doublehan07.github.io/">Han Zhang</a>,
-                    <a style="color:#000;" href="https://shurans.github.io/">Shuran Song&dagger;</a>,
-                    <a style="color:#000;" href="https://web.stanford.edu/~bohg/">Jeannette Bohg&dagger;</a>
-                    <br>Conference on Robot Learning (CoRL 2026)
-                    <br>
-                    <a href="https://mofpo.github.io">Website</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a href="https://arxiv.org/abs/2607.11884">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-                    <a href="https://github.com/pointW/mofpo">Code</a>
-                </p>
-                <br>
-                <p>
-                    <b>TL;DR</b>: Bimanual mobile manipulation is inherently multi-frame: no single action frame is best across a long-horizon task. Mixture of Frames Policy dynamically leverages the most suitable frame throughout task execution.
-                </p>
-                </div>
-            </div>
-
             <div class="pub" data-topics="manipulation sensing" data-selected="true">
                 <a href="https://panovine-bot.github.io/" style="height: 12em;" class="research-thumb">
                     <video id="teaser-panovine" autoplay muted loop playsinline preload="auto" width="100%">
@@ -195,6 +166,36 @@
                 <br>
                 <p>
                     <b>TL;DR</b>: Vine robots are soft, growing robots well suited to confined spaces. PanoVine is the first autonomous vine robot system, using rich whole-body vision feedback from 19 cameras distributed along its body to train an end-to-end visuomotor policy.
+                </p>
+                </div>
+            </div>
+
+            <div class="pub" data-topics="manipulation" data-selected="false">
+                <a href="https://mofpo.github.io" style="height: 12em;" class="research-thumb">
+                    <video id="teaser-mof" autoplay muted loop playsinline preload="auto" width="100%">
+                        <source src="figs/mof_teaser.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="pub-info">
+                <a href="https://mofpo.github.io" class="research-proj-title">
+                    Mixture of Frames Policy: Multi-Frame Action Denoising for Bimanual Mobile Manipulation
+                </a>
+                <p>
+                    <a style="color:#000;" href="https://www.dianwang.io/">Dian Wang*</a>,
+                    <a style="color:#000;" href="https://jisangpark.com">Jisang Park*</a>,
+                    <b>Xiaomeng Xu</b>,
+                    <a style="color:#000;" href="https://doublehan07.github.io/">Han Zhang</a>,
+                    <a style="color:#000;" href="https://shurans.github.io/">Shuran Song&dagger;</a>,
+                    <a style="color:#000;" href="https://web.stanford.edu/~bohg/">Jeannette Bohg&dagger;</a>
+                    <br>Conference on Robot Learning (CoRL 2026)
+                    <br>
+                    <a href="https://mofpo.github.io">Website</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                    <a href="https://arxiv.org/abs/2607.11884">Paper</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                    <a href="https://github.com/pointW/mofpo">Code</a>
+                </p>
+                <br>
+                <p>
+                    <b>TL;DR</b>: Bimanual mobile manipulation is inherently multi-frame: no single action frame is best across a long-horizon task. Mixture of Frames Policy dynamically leverages the most suitable frame throughout task execution.
                 </p>
                 </div>
             </div>
@@ -301,7 +302,7 @@
                     <a style="color: #000;" href="https://star-xcd.github.io/">Chendong Xin</a>,
                     <a style="color:#000;" href="https://lzylucy.github.io/">Zeyi Liu</a>,
                     <a style="color:#000;" href="https://shurans.github.io/">Shuran Song</a>
-                    <br>International Journal of Robotics Research (IJRR 2026)
+                    <br>International Journal of Robotics Research (IJRR 2026), <span style="background-color:#FFF1A8; padding:0 4px; border-radius:3px; font-weight:700;">Best Paper Honorable Mention (top 3 finalists)</span>
                     <br>Neural Information Processing Systems (NeurIPS 2025)
                     <br><a style="color:#000;" href="https://sites.google.com/view/h2r-corl2025/home">Human-to-Robot Workshop (CoRL 2025)</a>, <span style="background-color:#FFF1A8; padding:0 4px; border-radius:3px; font-weight:700;">Best Paper</span>
                     <br>
@@ -547,6 +548,8 @@
         <div class="section" id="talks">
             <h1>Talks</h1>
             <ul>
+                <li> [Nov 2026] <b>Dexterity through Hardware and Learning Co-Design</b> @ <a href="https://informatics.ed.ac.uk/ipab">IPAB Lab</a>, University of Edinburgh</li>
+                <li> [Nov 2026] <b>Dexterity through Hardware and Learning Co-Design</b> @ <a href="https://sung.engineering.upenn.edu">Sung Robotics Lab</a>, UPenn</li>
                 <li> [Oct 2026] <b>Dexterity through Hardware and Learning Co-Design</b> @ <a href="https://charm.stanford.edu">CHARM Lab</a>, Stanford</li>
                 <li> [Oct 2026] <b>Robots That See and Act with Their Whole Body</b> @ <a href="https://sundaerobotics.org">Sundae Robotics</a></li>
                 <li> [Oct 2026] <b>Robots That See and Act with Their Whole Body</b> @ <a href="https://www.benerl.org/seminar-series/schedule">BeNeRL Seminar</a></li>
