@@ -254,3 +254,32 @@ strong {
     border-color: var(--blue4);
     font-weight: 600;
 }
+/* News & Talks: dates in a fixed-width column, text (incl. wrapped lines) aligned after it */
+ul.dated li {
+    padding-left: 5.2em;
+    text-indent: -5.2em;
+}
+
+ul.dated li .date {
+    display: inline-block;
+    width: 5.2em;
+    text-indent: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Stretch each date to a fixed width so month and year line up across rows */
+ul.dated li .date {
+    text-align: justify;
+    text-align-last: justify;
+    white-space: nowrap;
+}
+
+#news-list li .date {
+    width: 4.2em;
+    margin-right: 1em;
+}
+
+#talks ul.dated li .date {
+    width: 4.7em;
+    margin-right: 0.5em;
+}
